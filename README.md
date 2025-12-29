@@ -1,7 +1,7 @@
 # 🎓 Student Management System (Java)
 
 A simple **Student Management System** built using **Core Java** and **Object-Oriented Programming (OOP)** concepts.  
-This project allows managing student records such as adding, viewing, searching, and deleting students.
+This project allows managing student records such as adding, viewing, searching,  students.
 
 ---
 
